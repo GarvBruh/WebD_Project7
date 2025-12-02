@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Star Events - Event Management</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e7f2ff;
+            margin: 0;
+        }
+        header {
+            background-color: #1b4b82;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        main {
+            padding: 15px;
+        }
+        section {
+            background-color: white;
+            border: 1px solid #c4d7f2;
+            padding: 10px 15px;
+            margin-bottom: 12px;
+        }
+        h2 {
+            margin-top: 0;
+            color: #1b4b82;
+        }
+        ul {
+            padding-left: 18px;
+        }
+        label {
+            display: block;
+            margin-top: 6px;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 5px;
+            margin-top: 3px;
+            box-sizing: border-box;
+        }
+        input[type="submit"] {
+            width: auto;
+            margin-top: 8px;
+            background-color: #1b4b82;
+            color: white;
+            border: none;
+            padding: 6px 12px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Star Events</h1>
+    <p>Simple event management for college fests and functions</p>
+</header>
+
+<main>
+
+    <section>
+        <h2>Our Events</h2>
+
+        <h3>College Fest Management</h3>
+        <p>
+            Complete support for annual college fests – stage setup, sound system,
+            decoration and basic coordination.
+        </p>
+
+        <h3>Birthday & Small Parties</h3>
+        <p>
+            Decoration, music and simple catering options for birthdays and family functions.
+        </p>
+
+        <h3>Corporate Meetups</h3>
+        <p>
+            Basic event setup for small office events, presentations and team meetings.
+        </p>
+    </section>
+
+    <section>
+        <h2>Booking Information</h2>
+        <p>Fill this form to get details and pricing for your event.</p>
+
+        <form>
+            <label>Name:</label>
+            <input type="text">
+
+            <label>Email:</label>
+            <input type="email">
+
+            <label>Type of Event:</label>
+            <select>
+                <option>College Fest</option>
+                <option>Birthday / Party</option>
+                <option>Corporate Meetup</option>
+            </select>
+
+            <label>Event Date:</label>
+            <input type="date">
+
+            <label>Approx Number of Guests:</label>
+            <input type="number">
+
+            <textarea rows="3" placeholder="Any special requirement (optional)"></textarea>
+
+            <input type="submit" value="Request Booking Info">
+        </form>
+
+           </section>
+
+    <section>
+        <h2>Testimonials</h2>
+        <p><b>Rahul (College Fest Committee):</b> “Star Events helped us with stage and sound setup. The team was on time and cooperative.”</p>
+        <p><b>Neha (Birthday Party):</b> “Simple decoration and music, exactly what we needed for a small family function.”</p>
+        <p><b>Amit (Office Meetup):</b> “They arranged basic event setup quickly and within our budget.”</p>
+    </section>
+
+</main>
+
+</body>
+</html>
